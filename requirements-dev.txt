@@ -1,0 +1,4 @@
+reportlab==5.0.1
+matplotlib==3.11.2
+httpx
+pytest

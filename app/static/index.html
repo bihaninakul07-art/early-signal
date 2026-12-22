@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Early Signal - student dropout risk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="card top">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="var(--accent)"/><path d="M7 22l6-6 5 4 9-10" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><strong>Early Signal</strong><span>Who may need help before they drop out?</span></div>
+    </div>
+    <button id="night" class="pill" type="button">Night mode</button>
+  </header>
+
+  <nav class="tabs card" aria-label="Sections">
+    <a href="#home">Overview</a>
+    <a href="#predict">Check a student</a>
+    <a href="#compare">Compare models</a>
+    <a href="#why">Why this model</a>
+    <a href="#how">How it works</a>
+    <a href="#test">Test on unseen data</a>
+  </nav>
+
+  <p id="status" class="card" role="status">Loading results. A sleeping server can take about a minute to wake.</p>
+  <main id="view" aria-live="polite"></main>
+
+  <footer>Data: Predict Students' Dropout and Academic Success (UCI, CC BY 4.0), one Portuguese institution. A study project: it should prompt support, never decide admission or label a student.</footer>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
